@@ -257,7 +257,19 @@ python src/web_app.py
 This project is for academic purposes.
 
 ---
+## Built by a collaborative student development team.
+```
+Laura-lee Jaynarain
+Dzanga Madi
+Martin van Staden
+Chantel Phaahla
+Gontse Moleijan
+```
+## Status
 
+Currently deployed internally as a demo. Active development ongoing.
+
+---
 ## 🧾 Executive Summary
 
 This project demonstrates a complete machine learning pipeline using the CRISP-DM framework to predict stroke risk and segment patients.
