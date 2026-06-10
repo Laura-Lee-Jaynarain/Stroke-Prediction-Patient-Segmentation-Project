@@ -190,7 +190,7 @@ A simple web application is provided to demonstrate model predictions.
 ## 🗂️ Project Structure
 
 ```
-MLG382-CYO-PROJECT/
+Stroke-Prediction-Patient-Segmentation-Project/
 │
 ├── data/
 │   ├── healthcare-dataset-stroke-data.csv
@@ -226,7 +226,7 @@ MLG382-CYO-PROJECT/
 
 ```bash
 git clone <repo-url>
-cd MLG382-CYO-PROJECT
+cd Stroke-Prediction-Patient-Segmentation-Project
 ```
 
 2. Install dependencies:
